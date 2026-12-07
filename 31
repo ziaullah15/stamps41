@@ -1,0 +1,33 @@
+{
+  "name": "Mauritius 1847 \"Post Office\" First Issue 2d Deep Blue VF-XF 85 #1/1",
+  "description": "The Mauritius \"Post Office\" stamps are the holy grail of philately. Issued in 1847, only 500 of each were printed by hand from a single copper plate, and just 27 are known to survive today. They were the island's first issue, and the first stamps of the British Empire issued outside Britain. The First Issue brings them into the physical world as 40 graded slabs. Each is cased and paired with its digital twin: one One Penny and one Two Pence at every grade from Poor 5 to Gem 100. Hidden at random among them is The Bordeaux Letter, a 1/1 tribute to the letter that united both stamps, known as the greatest item in all philately. The First Issue. 40 slabs. 20 grades. One letter.",
+  "image": "ipfs://bafybeifsaydz7sobqulgqyu7ye5kptq2fqiideocrkrmia32akdg4axs6m/2D_Gold_85_front_4096.webp",
+  "animation_url": "ipfs://bafybeiai3ukeplktreoijtymxrliaewtn6q2mvfsklapio5o6tjgos5lue/2D_Gold_85.glb",
+  "attributes": [
+    {
+      "trait_type": "Stamp",
+      "value": "Blue 2d"
+    },
+    {
+      "trait_type": "Grade",
+      "value": "VF-XF 85"
+    },
+    {
+      "trait_type": "Condition",
+      "value": "Very Fine-Extremely Fine"
+    },
+    {
+      "trait_type": "Physical",
+      "value": "Yes"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "#31/41"
+    },
+    
+    {
+      "trait_type": "Redemption Status",
+      "value": "Open"
+    }
+  ]
+}
